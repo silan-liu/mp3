@@ -1,0 +1,8 @@
+Song: 把晴天装进口袋
+Model: MiniMax Music-3.0
+
+[English Style Prompt]
+Upbeat Mandarin indie pop, cheerful and radiant mood, 118 BPM, bright acoustic guitar intro with crisp handclaps, bouncy bassline, light upbeat drums, sparkling electric piano, sweet airy female vocal singing with a warm smile, catchy uplifting chorus, clean modern studio mix
+
+[Chinese Style Prompt]
+轻快华语独立流行，阳光治愈、充满幸福感，118 BPM，清脆木吉他扫弦前奏搭配拍手声，弹性贝斯、轻快鼓点与明亮电钢琴，甜美通透带笑意的女声，副歌抓耳上扬，干净清透的现代录音室混音
